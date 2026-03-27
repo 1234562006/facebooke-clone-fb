@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facebook Clone with Emojis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">📘 FB Clone</div>
+        <input type="text" placeholder="🔍 Search Facebook">
+        <div class="menu">
+            <button>🏠 Home</button>
+            <button>👤 Profile</button>
+            <button>💬 Messages</button>
+            <button id="logout-btn">🚪 Logout</button>
+        </div>
+    </nav>
+
+    <div class="container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <ul>
+                <li>👤 Profile</li>
+                <li>👥 Friends</li>
+                <li>📄 Pages</li>
+                <li>👨‍👩‍👧‍👦 Groups</li>
+            </ul>
+        </div>
+
+        <!-- Main Feed -->
+        <div class="main-feed">
+            <div class="welcome-message"></div>
+
+            <!-- Post Creation Box -->
+            <div class="post-box">
+                <textarea id="post-input" placeholder="📝 What's on your mind?"></textarea>
+                <button id="post-btn">✏️ Post</button>
+            </div>
+
+            <!-- Posts -->
+            <div id="posts-container"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f0f2f5;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #1877f2;
+    color: white;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.navbar .logo {
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.navbar input {
+    flex: 1;
+    padding: 5px 10px;
+    border-radius: 20px;
+    border: none;
+}
+
+.navbar .menu button {
+    background: none;
+    border: none;
+    color: white;
+    margin-left: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* Layout */
+.container {
+    display: flex;
+    margin: 20px;
+    gap: 20px;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 200px;
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.sidebar ul li {
+    margin: 15px 0;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* Main Feed */
+.main-feed {
+    flex: 1;
+}
+
+/* Welcome message */
+.welcome-message {
+    background-color: white;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+/* Post Box */
+.post-box {
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.post-box textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    resize: none;
+    font-size: 16px;
+}
+
+.post-box button {
+    margin-top: 10px;
+    padding: 8px 15px;
+    background-color: #1877f2;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* Posts */
+.post {
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+.post .post-actions {
+    margin-top: 10px;
+}
+
+.post .post-actions button {
+    margin-right: 10px;
+    background: none;
+    border: none;
+    color: #1877f2;
+    cursor: pointer;
+    font-size: 16px;
+}
